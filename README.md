@@ -2,8 +2,10 @@
 
 💻 I'm a software engineer located in 🇵🇱 Poland 🥟
 
-✨ Area of IT interest - backend Web development, minimal maintenance AWS cloud platform setups
+✨ Area of IT interest - Developer tooling and backend Web development (Go preferred), minimal maintenance cloud platform setups (AWS preferred)
 
 📫 LinkedIn [*https://www.linkedin.com/in/pawelbanach/*](https://www.linkedin.com/in/pawelbanach/)
+
+> Computer Science is a journey. An epic one!
 
 ![](code_rafting_left_and_right.gif)
