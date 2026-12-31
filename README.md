@@ -4,7 +4,7 @@
 
 ✨ Area of IT interest - Developer tooling and backend Web development (Go preferred), minimal maintenance cloud platform setups (AWS preferred)
 
-📫 LinkedIn [*https://www.linkedin.com/in/pawelbanach/*](https://www.linkedin.com/in/pawelbanach/)
+📫 LinkedIn [*https://www.linkedin.com/in/pawel-banach-space/*](https://www.linkedin.com/in/pawel-banach-space/)
 
 > Computer Science is a journey. An epic one!
 
