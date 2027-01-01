@@ -1,6 +1,6 @@
 ### Hi there 👋 I'm Paweł `/ˈpa.vɛw/`[*](https://en.wiktionary.org/wiki/Pawe%C5%82)
 
-💻 I'm a software engineer located in 🇵🇱 Poland 🥟
+💻 I'm an AI-enhanced Software Engineer / AWS Platform Engineer located in 🇵🇱 Poland 🥟
 
 ✨ Area of IT interest - Developer tooling and backend Web development (Go preferred), minimal maintenance cloud platform setups (AWS preferred)
 
